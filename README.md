@@ -12,6 +12,7 @@ Godot 4 で「一からゲームを作る」ための OpenCode / Claude Code 向
 | `references/game-feel.md` | 面白さの構造、coyote time／入力バッファ、ヒットストップ、画面揺れ、外部の定番ノウハウ 10 選 |
 | `references/animation-feedback.md` | 当たり演出の 7 レイヤー、接触点／同時フレーム／コントラスト、アニメーションの 3 検証 |
 | `references/ui-design.md` | Minimum Viable HUD、情報の階層、レスポンス基準、色だけに依存しない設計、Godot 4 の Control/Theme |
+| `references/assets.md` | 無償の Godot アセット（AssetLib / Kenney / itch.io / 公式デモ / Noto Sans JP）とライセンス確認 |
 | `references/gdscript-patterns.md` | シグナル、ステートマシン、Resource、セーブ、オブジェクトプール、よくあるバグ |
 | `references/export.md` | エクスポートテンプレート、Windows / Web 書き出し、確認チェックリスト |
 

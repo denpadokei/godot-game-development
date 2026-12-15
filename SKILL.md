@@ -1,6 +1,6 @@
 ---
 name: godot-game-development
-description: Godot 4 で一からゲームを作るときに使う、企画からビルドまでの全体ワークフローと「ゲームを面白くする」ノウハウのガイド。Unity ではなく Godot を選んだ場合に参照する。GDScript / C# のコード定型、CharacterBody2D による操作、シーンとシグナル、Tween / ヒットストップ / 画面揺れなどのゲームフィール演出、当たりやアニメーションへのフィードバック、HUD / メニューの情報設計とアクセシビリティ、プレイテスト、エクスポート（Windows / Web）を扱う。「ゲームを作りたい」「Godot で実装して」「動きが気持ちよくない」「面白くしたい」「ゲームフィールを改善して」「UI が分かりにくい」「HUD を改善して」「色だけに頼らない設計にして」「レベルを量産したい」「書き出して配布したい」といった依頼では、明示的に Skill 名が出ていなくても必ず使う。
+description: Godot 4 で一からゲームを作るときに使う、企画からビルドまでの全体ワークフローと「ゲームを面白くする」ノウハウのガイド。Unity ではなく Godot を選んだ場合に参照する。GDScript / C# のコード定型、CharacterBody2D による操作、シーンとシグナル、Tween / ヒットストップ / 画面揺れなどのゲームフィール演出、当たりやアニメーションへのフィードバック、HUD / メニューの情報設計とアクセシビリティ、プレイテスト、エクスポート（Windows / Web）を扱う。「ゲームを作りたい」「Godot で実装して」「動きが気持ちよくない」「面白くしたい」「ゲームフィールを改善して」「UI が分かりにくい」「HUD を改善して」「色だけに頼らない設計にして」「無料アセットを探して」「CC0 の素材は？」「レベルを量産したい」「書き出して配布したい」といった依頼では、明示的に Skill 名が出ていなくても必ず使う。
 license: MIT
 metadata:
   version: "1.0.0"
@@ -101,6 +101,7 @@ func _physics_process(delta: float) -> void:
 - `references/game-feel.md` — ゲームを面白くするノウハウと Godot 4 の演出コード
 - `references/animation-feedback.md` — 当たり・跳び・着地など 1 動作へのフィードバックの層構造と、アニメーション設定の検証
 - `references/ui-design.md` — HUD の情報階層、UI のレスポンス基準、色だけに依存しない設計、Godot 4 の Control/Theme 実装
+- `references/assets.md` — 無償で使える Godot アセット（AssetLib / Kenney / itch.io / 公式デモ / Noto Sans JP）とライセンス確認
 - `references/gdscript-patterns.md` — GDScript のコード定型とよくあるバグ
 - `references/export.md` — エクスポートテンプレートの導入と Windows / Web 書き出し
 
